@@ -1,0 +1,17 @@
+# Pebble build artifacts
+build/
+
+# SDK/IDE files
+.pebble-builds/
+.pebble/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
